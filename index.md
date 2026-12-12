@@ -2,7 +2,7 @@
 title: Alex Ro
 home: true
 ---
-<section class="hero" aria-labelledby="intro">
+<section class="hero" id="about-me" aria-labelledby="intro">
   <div class="hero-copy">
     <p class="meta hero-label">Alex Ro / Software engineer</p>
     <h1 id="intro">AI agents, MCP,<br> and <em>AWS.</em></h1>
@@ -15,7 +15,7 @@ home: true
 </section>
 
 <section class="section" id="work" aria-labelledby="work-title">
-  <div class="section-heading">
+  <div class="section-heading" id="projects">
     <h2 id="work-title">Selected Work</h2>
     <p class="meta">2026</p>
   </div>

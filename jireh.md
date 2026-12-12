@@ -1,8 +1,9 @@
 ---
 title: "Jireh - Family Budget Tracker"
+title_id: jireh---family-budget-tracker
 ---
 
-<img class="project-shot" src="/images/jireh.jpg" alt="Jireh app icon"/>
+<img class="project-shot" src="{{ '/images/jireh.jpg' | relative_url }}" alt="Jireh app icon"/>
 
 **Project Description:**
 
@@ -12,7 +13,7 @@ A mobile and web budget app for tracking a family’s income and spending. The h
 
 ---
 
-### What it does
+## What it does
 
 - Starts from a small set of sample transactions (food, utilities, and income)
 - Adds a transaction after checking that the category is present and the amount is a non-zero number
@@ -23,7 +24,7 @@ Transaction state lives in the app session. The current build does not persist d
 
 ---
 
-### Stack
+## Stack
 
 - Expo SDK 57 and Expo Router
 - React Native and TypeScript

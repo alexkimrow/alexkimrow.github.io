@@ -1,8 +1,9 @@
 ---
 title: "AWS Data Engineering Pipeline - Real-Time Weather Analytics"
+title_id: aws-data-engineering-pipeline---real-time-weather-analytics
 ---
 
-<img class="project-shot" src="/images/aws-pipeline.png" alt="AWS architecture diagram for the weather pipeline"/>
+<img class="project-shot" src="{{ '/images/aws-pipeline.png' | relative_url }}" alt="AWS architecture diagram for the weather pipeline"/>
 
 **Project Description:**
 
@@ -12,7 +13,7 @@ An end-to-end serverless pipeline on AWS. It ingests real-time weather data, tra
 
 ---
 
-### Problem Statement
+## Problem Statement
 
 Organizations need scalable, cost-effective solutions for:
 
@@ -30,7 +31,7 @@ Traditional ETL pipelines often suffer from:
 
 ---
 
-### Solution Architecture
+## Solution Architecture
 
 This project implements a fully serverless, event-driven architecture on AWS:
 
@@ -58,9 +59,9 @@ Grafana Dashboards (Visualization)
 
 ---
 
-### Technical Implementation
+## Technical Implementation
 
-#### 1. Data Ingestion with Lambda
+### 1. Data Ingestion with Lambda
 
 **Lambda Function:** Automated weather data fetching every 5 minutes
 
@@ -113,7 +114,7 @@ def lambda_handler(event, context):
 
 ---
 
-#### 2. Streaming Data Delivery with Kinesis Firehose
+### 2. Streaming Data Delivery with Kinesis Firehose
 
 **Configuration:**
 
@@ -131,7 +132,7 @@ def lambda_handler(event, context):
 
 ---
 
-#### 3. Schema Discovery with Glue Crawler
+### 3. Schema Discovery with Glue Crawler
 
 **Glue Crawler Configuration:**
 
@@ -160,7 +161,7 @@ def lambda_handler(event, context):
 
 ---
 
-#### 4. Data Transformation with Glue Jobs
+### 4. Data Transformation with Glue Jobs
 
 **Transform to Optimized Parquet Format:**
 
@@ -221,7 +222,7 @@ if response["QueryExecution"]["Status"]["State"] == 'FAILED':
 
 ---
 
-#### 5. Data Quality Checks
+### 5. Data Quality Checks
 
 **Automated Quality Validation:**
 
@@ -259,7 +260,7 @@ else:
 
 ---
 
-#### 6. Production Deployment with Versioning
+### 6. Production Deployment with Versioning
 
 ```python
 import sys
@@ -293,7 +294,7 @@ queryStart = client.start_query_execution(
 
 ---
 
-### Data Schema
+## Data Schema
 
 | Column      | Type   | Description                         |
 | ----------- | ------ | ----------------------------------- |
@@ -308,9 +309,9 @@ queryStart = client.start_query_execution(
 
 ---
 
-### Visualization & Analytics
+## Visualization & Analytics
 
-#### Grafana Dashboard Configuration
+### Grafana Dashboard Configuration
 
 **Athena Data Source Setup:**
 
@@ -343,7 +344,7 @@ ORDER BY time DESC
 
 ---
 
-### Workflow Orchestration
+## Workflow Orchestration
 
 **AWS Step Functions State Machine:**
 
@@ -395,7 +396,7 @@ ORDER BY time DESC
 
 ---
 
-### Technologies & AWS Services
+## Technologies & AWS Services
 
 **Core AWS Services:**
 
@@ -419,16 +420,16 @@ ORDER BY time DESC
 
 ---
 
-### Performance & Cost Optimization
+## Performance & Cost Optimization
 
-#### Performance Metrics
+### Performance Metrics
 
 - **Ingestion Latency:** < 1 second from API to S3
 - **Query Performance:** 90% reduction with Parquet vs JSON
 - **Dashboard Refresh:** 30-second intervals with minimal lag
 - **Storage Efficiency:** 70% compression with Snappy Parquet
 
-#### Cost Optimization Strategies
+### Cost Optimization Strategies
 
 1. **Serverless Architecture:** Pay only for actual compute time
 2. **Parquet Format:** Reduced storage costs and query scan volumes
@@ -448,9 +449,9 @@ ORDER BY time DESC
 
 ---
 
-### Key Learnings & Best Practices
+## Key Learnings & Best Practices
 
-#### Technical Insights
+### Technical Insights
 
 1. **Event-Driven Architecture:** Decouples components for better scalability
 2. **Parquet Optimization:** Columnar format dramatically improves query performance
@@ -458,7 +459,7 @@ ORDER BY time DESC
 4. **Quality Gates:** Automated checks prevent bad data propagation
 5. **Idempotency:** Timestamped table versions enable safe retries
 
-#### Data Engineering Best Practices
+### Data Engineering Best Practices
 
 - **Separation of Concerns:** Raw, transformed, and production data in separate buckets
 - **Version Control:** All infrastructure as code (CloudFormation/Terraform)
@@ -468,7 +469,7 @@ ORDER BY time DESC
 
 ---
 
-### Future Enhancements
+## Future Enhancements
 
 1. **Multi-Source Ingestion:** Aggregate data from multiple weather APIs
 2. **Machine Learning Integration:** Forecast models using SageMaker
@@ -479,7 +480,7 @@ ORDER BY time DESC
 
 ---
 
-### Impact & Applications
+## Impact & Applications
 
 **Real-World Use Cases:**
 
@@ -497,7 +498,7 @@ ORDER BY time DESC
 
 ---
 
-### Acknowledgements
+## Acknowledgements
 
 - [Build Your First Serverless Data Engineering Project Course](https://maven.com/david-freitag/first-serverless-de-project) - Maven Analytics
 - [Open-Meteo Weather API](https://open-meteo.com/) - Free weather data

@@ -1,8 +1,9 @@
 ---
 title: "Customer Segmentation - Online Retail K-Means Clustering"
+title_id: customer-segmentation---online-retail-k-means-clustering
 ---
 
-<img class="project-shot" src="/images/customer-segments.png" alt="3D scatter plot of customer clusters"/>
+<img class="project-shot" src="{{ '/images/customer-segments.png' | relative_url }}" alt="3D scatter plot of customer clusters"/>
 
 **Project Description**
 
@@ -12,7 +13,7 @@ Customer segmentation is crucial for businesses to understand their customer bas
 
 ---
 
-### Problem Statement
+## Problem Statement
 
 Online retailers face challenges in understanding diverse customer behaviors and optimizing marketing spend. Without proper segmentation, businesses risk:
 
@@ -24,9 +25,9 @@ This project addresses these challenges by identifying distinct customer segment
 
 ---
 
-### Methodology
+## Methodology
 
-#### Data Preprocessing
+### Data Preprocessing
 
 - **Dataset:** Online Retail II dataset from Kaggle containing transactional data
 - **Cleaning Steps:**
@@ -35,7 +36,7 @@ This project addresses these challenges by identifying distinct customer segment
   - Handled outliers using IQR (Interquartile Range) method
   - Created customer-level aggregations from transaction-level data
 
-#### Feature Engineering - MRF Framework
+### Feature Engineering - MRF Framework
 
 Engineered three key features to capture customer value:
 
@@ -57,7 +58,7 @@ recency = (reference_date - df.groupby('CustomerID')['InvoiceDate'].max()).dt.da
 frequency = df.groupby('CustomerID')['InvoiceNo'].nunique()
 ```
 
-#### Model Selection & Optimization
+### Model Selection & Optimization
 
 - **Algorithm:** K-Means Clustering
 - **Optimization Approach:**
@@ -69,7 +70,7 @@ frequency = df.groupby('CustomerID')['InvoiceNo'].nunique()
 
 ---
 
-### Technical Implementation
+## Technical Implementation
 
 ```python
 from sklearn.cluster import KMeans
@@ -96,9 +97,9 @@ cluster_summary = rfm_df.groupby('Cluster').agg({
 
 ---
 
-### Results & Business Insights
+## Results & Business Insights
 
-#### Cluster Profiles
+### Cluster Profiles
 
 **Cluster 0 - Champions (High Value, High Engagement)**
 
@@ -128,7 +129,7 @@ cluster_summary = rfm_df.groupby('Cluster').agg({
 - **Business Strategy:** Onboarding programs, incentives for second purchase
 - **Marketing Focus:** Welcome series, introductory discounts
 
-#### Performance Metrics
+### Performance Metrics
 
 - **Silhouette Score:** 0.42 (indicating reasonable cluster separation)
 - **Inertia Reduction:** 73% from k=2 to k=4
@@ -136,7 +137,7 @@ cluster_summary = rfm_df.groupby('Cluster').agg({
 
 ---
 
-### Visualizations
+## Visualizations
 
 The project includes comprehensive visualizations:
 
@@ -147,7 +148,7 @@ The project includes comprehensive visualizations:
 
 ---
 
-### Technologies Used
+## Technologies Used
 
 - **Python:** Core programming language
 - **Pandas:** Data manipulation and aggregation
@@ -158,7 +159,7 @@ The project includes comprehensive visualizations:
 
 ---
 
-### Impact & Recommendations
+## Impact & Recommendations
 
 **Quantifiable Business Value:**
 
@@ -176,7 +177,7 @@ The project includes comprehensive visualizations:
 
 ---
 
-### Technical Learnings
+## Technical Learnings
 
 - Importance of outlier treatment in clustering algorithms
 - Feature scaling significantly impacts K-Means performance

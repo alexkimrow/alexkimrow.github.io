@@ -30,12 +30,12 @@
         <a class="back" href="{{ '/' | relative_url }}#{% if page.project_index %}work{% else %}earlier-work{% endif %}">← Back to work</a>
         <header class="detail-header">
           {% if page.project_index %}<p class="meta">Selected work / {{ page.project_index }} / 2026</p>{% endif %}
-          <h1>{{ page.title | escape }}</h1>
+          <h1{% if page.title_id %} id="{{ page.title_id | escape }}"{% endif %}>{{ page.title | escape }}</h1>
           {% if page.summary %}<p class="detail-summary">{{ page.summary | escape }}</p>{% endif %}
           {% if page.stack %}<p class="meta stack">{{ page.stack | join: ' · ' | escape }}</p>{% endif %}
           {% include project-links.html project=page %}
         </header>
-        <div class="prose">
+        <div class="prose{% if page.title_id %} legacy-prose{% endif %}">
           {{ content }}
         </div>
       </article>
