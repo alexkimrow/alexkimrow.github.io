@@ -1,6 +1,9 @@
-## Guaconomics - Avocado Price Predictor
+---
+title: "Guaconomics - Avocado Price Predictor"
+title_id: guaconomics---avocado-price-predictor
+---
 
-<img class="project-shot" src="/images/guaconomics.png" alt="Guaconomics screen for predicting avocado prices"/>
+<img class="project-shot" src="{{ '/images/guaconomics.png' | relative_url }}" alt="Guaconomics screen for predicting avocado prices"/>
 
 **Project Description:**
 
@@ -10,7 +13,7 @@ A full-stack machine learning app that predicts U.S. avocado prices from region,
 
 ---
 
-### What it does
+## What it does
 
 The model is trained on the Hass Avocado Board dataset, about 18,000 weekly records from 2015 to 2023 across 54 U.S. regions. The app asks for size, year, conventional or organic type, and region, then returns a predicted average price.
 
@@ -24,7 +27,7 @@ The interface maps that price into four tiers (Budget, Reasonable, Pricey, Splur
 
 ---
 
-### Stack
+## Stack
 
 - **Model:** scikit-learn Random Forest, Pandas, NumPy, target encoding for region, one-hot encoding for type, StandardScaler
 - **API:** Flask, `POST /predict` and `GET /health`

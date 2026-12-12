@@ -1,6 +1,9 @@
-## Damage Detective - Generative AI House Inspection Application
+---
+title: "Damage Detective - Generative AI House Inspection Application"
+title_id: damage-detective---generative-ai-house-inspection-application
+---
 
-<img class="project-shot" src="/images/logo.png" alt="Damage Detective logo"/>
+<img class="project-shot" src="{{ '/images/logo.png' | relative_url }}" alt="Damage Detective logo"/>
 
 **Project Description:**
 
@@ -10,7 +13,7 @@ An innovative AI-powered house inspection application that leverages generative 
 
 ---
 
-### Problem Statement
+## Problem Statement
 
 Traditional house inspections present significant challenges:
 
@@ -23,7 +26,7 @@ Inspired by a team member's personal experience with a costly, laborious inspect
 
 ---
 
-### Solution Architecture
+## Solution Architecture
 
 Our application combines multiple state-of-the-art AI models in a pipeline:
 
@@ -39,7 +42,7 @@ Llama-2 Model (Cost Estimation & Recommendations)
 Structured Output (Damage Report + Action Items)
 ```
 
-#### Technical Stack
+### Technical Stack
 
 - **Archetype AI:** Visual question-answering model for damage detection
 - **Llama-2:** Large language model for cost estimation and recommendations
@@ -48,9 +51,9 @@ Structured Output (Damage Report + Action Items)
 
 ---
 
-### Key Features
+## Key Features
 
-#### 1. Visual Damage Analysis
+### 1. Visual Damage Analysis
 
 Accepts images or videos of potential house defects and provides:
 
@@ -83,14 +86,14 @@ def analyze_damage(image_input):
     }
 ```
 
-#### 2. Intelligent Prompt Optimization
+### 2. Intelligent Prompt Optimization
 
 - Evaluated prompt responses using sentiment analysis
 - Correlated visual features with damage types
 - Optimized queries for different damage categories (water, structural, electrical, etc.)
 - Achieved higher accuracy through context-aware prompting
 
-#### 3. Cost Estimation & Risk Assessment
+### 3. Cost Estimation & Risk Assessment
 
 Provides actionable financial information:
 
@@ -99,7 +102,7 @@ Provides actionable financial information:
 - **Priority Ranking:** Urgent vs. deferred maintenance
 - **Maintenance Recommendations:** Preventive measures
 
-#### 4. Personalization & Flexibility
+### 4. Personalization & Flexibility
 
 Open-ended design allowing users to:
 
@@ -110,9 +113,9 @@ Open-ended design allowing users to:
 
 ---
 
-### Technical Implementation
+## Technical Implementation
 
-#### Model Integration
+### Model Integration
 
 ```python
 import archetype_ai
@@ -143,7 +146,7 @@ def inspect_property(media_file, user_query=None):
     return parse_report(final_report)
 ```
 
-#### Sentiment-Optimized Prompting
+### Sentiment-Optimized Prompting
 
 ```python
 def optimize_query(visual_analysis):
@@ -166,16 +169,16 @@ def optimize_query(visual_analysis):
 
 ---
 
-### Results & Performance
+## Results & Performance
 
-#### Hacklytics 2024 Outcomes
+### Hacklytics 2024 Outcomes
 
 - **Speed:** Reduced inspection time from hours to < 2 minutes
 - **Cost Savings:** Eliminated $200-500 inspection fees
 - **Accuracy:** Prompt optimization improved response relevance by 35%
 - **User Feedback:** Judges praised innovative use of multi-model pipeline
 
-#### Model Performance
+### Model Performance
 
 - **Visual Detection Accuracy:** Successfully identified damage in 90%+ of test cases
 - **Cost Estimation:** Within 20% margin of professional quotes (limited validation data)
@@ -183,9 +186,9 @@ def optimize_query(visual_analysis):
 
 ---
 
-### Future Enhancements
+## Future Enhancements
 
-#### Planned Features
+### Planned Features
 
 1. **Image-to-Image Generation (Stable Diffusion)**
 
@@ -212,7 +215,7 @@ def optimize_query(visual_analysis):
 
 ---
 
-### Technologies Used
+## Technologies Used
 
 - **Archetype AI:** Visual question-answering and damage detection
 - **Llama-2:** Natural language understanding and report generation
@@ -223,7 +226,7 @@ def optimize_query(visual_analysis):
 
 ---
 
-### Impact & Learnings
+## Impact & Learnings
 
 **Business Impact:**
 
@@ -241,7 +244,7 @@ def optimize_query(visual_analysis):
 
 ---
 
-### Hacklytics 2024 Recognition
+## Hacklytics 2024 Recognition
 
 This project was developed during Hacklytics 2024, demonstrating:
 
@@ -252,7 +255,7 @@ This project was developed during Hacklytics 2024, demonstrating:
 
 ---
 
-### Team & Contributions
+## Team & Contributions
 
 Built by a multidisciplinary team combining expertise in:
 
