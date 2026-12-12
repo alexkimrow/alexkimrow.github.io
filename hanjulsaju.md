@@ -3,7 +3,7 @@ title: "한줄사주 / Sangdam Saju"
 summary: "Short AI answers to questions about Korean saju (사주팔자). Includes Stripe test-mode checkout for question packs."
 project_index: "03"
 thumbnail: "/images/projects/hanjulsaju.png"
-thumb_alt: "Saju homepage with an illustrated cat holding a mug, a question button, and a sample reading"
+thumb_alt: "Sangdam Saju landing page with an illustrated cat holding a mug, a question button, and a sample reading prompt"
 stack:
   - Next.js
   - pnpm monorepo
