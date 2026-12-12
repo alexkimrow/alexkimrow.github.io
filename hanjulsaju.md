@@ -2,7 +2,8 @@
 title: "한줄사주 / Sangdam Saju"
 summary: "Short AI answers to questions about Korean saju (사주팔자). Includes Stripe test-mode checkout for question packs."
 project_index: "03"
-cover: "四柱"
+thumbnail: "/images/projects/hanjulsaju.png"
+thumb_alt: "Saju homepage with an illustrated cat holding a mug, a question button, and a sample reading"
 stack:
   - Next.js
   - pnpm monorepo
@@ -14,6 +15,10 @@ live:
   - label: Web
     url: https://hanjulsaju.vercel.app
 ---
+
+<figure class="detail-hero" markdown="0">
+  <img src="{{ page.thumbnail | relative_url }}" alt="{{ page.thumb_alt | escape }}" width="1280" height="800" decoding="async">
+</figure>
 
 ## What it does
 

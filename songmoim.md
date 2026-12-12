@@ -2,7 +2,8 @@
 title: "Songmoim"
 summary: "Worship song and setlist management for church teams."
 project_index: "04"
-cover: "SM"
+thumbnail: "/images/projects/songmoim.png"
+thumb_alt: "Three mobile screens showing the song library, Sunday setlist, and team assignments"
 stack:
   - Expo
   - React Native
@@ -12,6 +13,10 @@ stack:
   - Supabase Auth
   - Expo Router
 ---
+
+<figure class="detail-hero" markdown="0">
+  <img src="{{ page.thumbnail | relative_url }}" alt="{{ page.thumb_alt | escape }}" width="1280" height="800" decoding="async">
+</figure>
 
 ## What it does
 

@@ -22,10 +22,10 @@ home: true
   <div class="gallery">
     {% assign projects = site.pages | where_exp: "project", "project.project_index != nil" | sort: "project_index" %}
     {% for project in projects %}
-    <article class="project-card project-{{ project.project_index }}">
-      <div class="cover" aria-hidden="true">
-        <span class="meta cover-index">{{ project.project_index }}</span>
-        <span class="cover-type">{{ project.cover | escape }}</span>
+    <article class="project-card">
+      <div class="cover">
+        <img src="{{ project.thumbnail | relative_url }}" alt="{{ project.thumb_alt | escape }}" width="1280" height="800"{% unless forloop.first %} loading="lazy"{% endunless %} decoding="async">
+        <span class="meta cover-index" aria-hidden="true">{{ project.project_index }}</span>
       </div>
       <div class="card-body">
         <h3><a href="{{ project.url | relative_url }}"><span class="sr-only">{{ project.project_index }} </span>{{ project.title | escape }} <span class="card-arrow" aria-hidden="true">↗</span></a></h3>

@@ -2,7 +2,8 @@
 title: "Roena Med Spa"
 summary: "Clinic website, AI receptionist, and client mobile app."
 project_index: "02"
-cover: "R"
+thumbnail: "/images/projects/roena-med-spa.png"
+thumb_alt: "Clinic homepage with consultation booking and a portrait advertising customized filler"
 stack:
   - React
   - TypeScript
@@ -17,6 +18,10 @@ live:
   - label: Public site
     url: https://roenamedspa.com
 ---
+
+<figure class="detail-hero" markdown="0">
+  <img src="{{ page.thumbnail | relative_url }}" alt="{{ page.thumb_alt | escape }}" width="1280" height="800" decoding="async">
+</figure>
 
 ## What it does
 

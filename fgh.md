@@ -2,7 +2,8 @@
 title: "FGH App"
 summary: "Korean-first mobile and web platform for Full Gospel Church of Houston."
 project_index: "01"
-cover: "FGH"
+thumbnail: "/images/projects/fgh.png"
+thumb_alt: "Three church app screens showing sermon videos, the home page, and worship times"
 stack:
   - Expo SDK 54
   - React Native
@@ -15,6 +16,10 @@ live:
   - label: Web
     url: https://fgh-web.onrender.com
 ---
+
+<figure class="detail-hero" markdown="0">
+  <img src="{{ page.thumbnail | relative_url }}" alt="{{ page.thumb_alt | escape }}" width="1280" height="800" decoding="async">
+</figure>
 
 ## What it does
 
