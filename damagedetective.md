@@ -1,4 +1,6 @@
-## Damage Detective - Generative AI House Inspection Application
+---
+title: "Damage Detective - Generative AI House Inspection Application"
+---
 
 <img class="project-shot" src="/images/logo.png" alt="Damage Detective logo"/>
 

@@ -1,4 +1,6 @@
-## Jireh - Family Budget Tracker
+---
+title: "Jireh - Family Budget Tracker"
+---
 
 <img class="project-shot" src="/images/jireh.jpg" alt="Jireh app icon"/>
 

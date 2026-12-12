@@ -1,4 +1,6 @@
-## Customer Segmentation - Online Retail K-Means Clustering
+---
+title: "Customer Segmentation - Online Retail K-Means Clustering"
+---
 
 <img class="project-shot" src="/images/customer-segments.png" alt="3D scatter plot of customer clusters"/>
 

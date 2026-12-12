@@ -1,4 +1,6 @@
-## AWS Data Engineering Pipeline - Real-Time Weather Analytics
+---
+title: "AWS Data Engineering Pipeline - Real-Time Weather Analytics"
+---
 
 <img class="project-shot" src="/images/aws-pipeline.png" alt="AWS architecture diagram for the weather pipeline"/>
 

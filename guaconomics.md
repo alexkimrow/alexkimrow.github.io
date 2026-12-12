@@ -1,4 +1,6 @@
-## Guaconomics - Avocado Price Predictor
+---
+title: "Guaconomics - Avocado Price Predictor"
+---
 
 <img class="project-shot" src="/images/guaconomics.png" alt="Guaconomics screen for predicting avocado prices"/>
 

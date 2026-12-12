@@ -1,137 +1,170 @@
-# About Me
-
-Software engineer and M.S. Computer Science student at Georgia Tech. I focus on AI agents that use the Model Context Protocol (MCP), and on the AWS systems those agents depend on.
-
-An agent decides what to do next. MCP is how it discovers tools, passes context, and calls the systems it is allowed to use. The cloud side is AWS: queues, scheduled functions, object storage, and queryable datasets.
-
-<div class="focus-grid">
-<div class="focus-card">
-<h3>AI agents and MCP</h3>
-<p>Tool-using agents. The agent plans the step, MCP exposes the tool, and the call carries only the context that tool needs. That is the interface between the model and the systems it acts on.</p>
-</div>
-<div class="focus-card">
-<h3>AWS</h3>
-<p>Serverless and event-driven cloud. Lambda, EventBridge, SQS, Kinesis Firehose, S3, Glue, Athena, Step Functions, and CloudWatch. The weather pipeline below is the full path from ingest to dashboard.</p>
-</div>
-</div>
-
-I am an engineer on [Reltio](https://www.reltio.com/)’s Cloud Data & AI Platform, a cloud system that supplies real-time enterprise data and business context for AI agents. Before that I was a data engineer on Divergent’s machine learning additive-manufacturing team, a machine learning engineer at Intext AI, and a graduate teaching assistant for Georgia Tech’s Machine Learning course, CS 7641.
-
 ---
-
-## Technical Skills
-
-**AI agents and MCP**  
-Model Context Protocol (MCP) | Tool-using agents | LLMs | Context and tool design
-
-**AWS**  
-Lambda | EventBridge | SQS | Kinesis Firehose | S3 | Glue | Athena | Step Functions | CloudWatch
-
-**Machine learning**  
-Python | PyTorch | scikit-learn | Pandas | NumPy | Matplotlib | Seaborn | OpenCV
-
-**Languages**  
-Python | SQL | Java | JavaScript | C++
-
-**Other cloud and data**  
-Apache Spark | Azure | Microsoft Fabric | Power BI | Docker | FastAPI | REST | GraphQL | Node.js | MongoDB | MySQL
-
-**Also**  
-Master data management | MLOps | NLP | Computer vision
-
+title: Alex Ro
+home: true
 ---
+<section class="hero" aria-labelledby="intro">
+  <div class="hero-copy">
+    <p class="meta hero-label">Alex Ro / Software engineer</p>
+    <h1 id="intro">AI agents, MCP,<br> and <em>AWS.</em></h1>
+    <p class="hero-summary">I’m an M.S. Computer Science student at Georgia Tech and an engineer on Reltio’s Cloud Data &amp; AI Platform. I focus on AI agents that use the Model Context Protocol and the AWS systems they depend on.</p>
+    {% include social.html %}
+  </div>
+  <figure class="portrait">
+    <img src="{{ '/images/profile.jpg' | relative_url }}" alt="Portrait of Alex Ro" fetchpriority="high">
+  </figure>
+</section>
 
-## Education
+<section class="section" id="work" aria-labelledby="work-title">
+  <div class="section-heading">
+    <h2 id="work-title">Selected Work</h2>
+    <p class="meta">2026</p>
+  </div>
+  <div class="gallery">
+    {% assign projects = site.pages | where_exp: "project", "project.project_index != nil" | sort: "project_index" %}
+    {% for project in projects %}
+    <article class="project-card project-{{ project.project_index }}">
+      <div class="cover" aria-hidden="true">
+        <span class="meta cover-index">{{ project.project_index }}</span>
+        <span class="cover-type">{{ project.cover | escape }}</span>
+      </div>
+      <div class="card-body">
+        <h3><a href="{{ project.url | relative_url }}"><span class="sr-only">{{ project.project_index }} </span>{{ project.title | escape }} <span class="card-arrow" aria-hidden="true">↗</span></a></h3>
+        <p>{{ project.summary | escape }}</p>
+        <p class="meta stack">{{ project.stack | join: ' · ' | escape }}</p>
+        {% include project-links.html project=project %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
 
-**Master of Science in Computer Science**  
-Georgia Institute of Technology | Specialization: AI / Machine Learning
-
----
-
-## Experience
-
-Roles and dates follow my [LinkedIn](https://www.linkedin.com/in/alexkimro/).
-
-**Engineer**  
-[Reltio](https://www.reltio.com/) · Cloud Data & AI Platform | Jan 2025 – Present
-
-- Engineer on the Cloud Data & AI Platform. The product is cloud infrastructure for real-time master data and business context that enterprise AI agents use.
-
-**Graduate Teaching Assistant**  
-[Georgia Institute of Technology](https://www.gatech.edu/) · Machine Learning, CS 7641 | Jan 2025 – Apr 2026 · Remote
-
-- Teaching assistant for the graduate Machine Learning course, CS 7641.
-
-**Machine Learning Engineer**  
-[Intext AI](https://www.linkedin.com/company/intext-ai) | Jun 2025 – Aug 2025
-
-- Machine learning engineering role at an early-stage AI company.
-
-**Data Engineer**  
-[Divergent](https://www.linkedin.com/company/divergenttechnologies) · Machine Learning Additive Manufacturing, Software | Jul 2024 – Nov 2024 · Los Angeles, California
-
-- Data engineer on the machine learning additive-manufacturing software team at Divergent, a digital manufacturing company.
-
-**Engineer**  
-[FutureSoft, Inc.](https://www.linkedin.com/company/futuresoft-inc.) | Apr 2022 – Jun 2024 · Houston, Texas
-
-- Software engineer at FutureSoft in Houston. The company builds terminal-emulation software.
-
-**Junior Software Engineer**  
-Things Above Apparel | Jan 2021 – Jan 2022
-
-- Junior software engineer at Things Above Apparel.
-
----
-
-# Projects
-
-AWS is the cloud project. The other write-ups are applied machine learning, including a multi-model inspection pipeline. Each one links to the public repository.
-
----
-
-[AWS Data Engineering Pipeline - Real-Time Weather Analytics](/awsdatapipeline)
-
-Serverless analytics on AWS. EventBridge triggers Lambda, Kinesis Firehose lands records in S3, Glue catalogs and transforms them, Athena queries the result, and Step Functions runs the jobs. Grafana is the dashboard. CloudWatch holds the logs.
-
-<img class="project-shot" src="/images/aws-pipeline.png" alt="AWS architecture diagram for the weather pipeline: Lambda, Kinesis Firehose, S3, Glue, Athena, and Grafana"/>
-
----
-
-[Guaconomics - Avocado Price Predictor](/guaconomics)
-
-Full-stack machine learning app. A Random Forest model trained on Hass Avocado Board data serves price predictions through a Flask API and a Next.js interface.
-
-<img class="project-shot" src="/images/guaconomics.png" alt="Guaconomics screen for predicting avocado prices"/>
-
----
-
-[Damage Detective - Generative AI House Inspection](/damagedetective)
-
-Hacklytics 2024 project. A visual question-answering model describes the damage, then Llama-2 turns that context into a repair estimate. Two models, one handoff.
-
-<img class="project-shot" src="/images/logo.png" alt="Damage Detective logo"/>
-
----
-
-[Customer Segmentation - Online Retail K-Means](/customersegmentation)
-
-Unsupervised segmentation of online retail customers with monetary value, recency, and frequency features.
-
-<img class="project-shot" src="/images/customer-segments.png" alt="3D scatter plot of customer clusters by monetary value, frequency, and recency"/>
-
----
-
-[Jireh - Family Budget Tracker](/jireh)
-
-Expo and React Native app for logging family income and expenses, with running totals for income, spending, and balance.
-
-<img class="project-shot" src="/images/jireh.jpg" alt="Jireh app icon"/>
-
----
+<section class="section archive" id="earlier-work" aria-labelledby="archive-title">
+  <div class="section-heading">
+    <h2 id="archive-title">Earlier Work</h2>
+  </div>
+  <ul class="archive-list">
+  <li class="archive-row">
+    <img src="{{ '/images/aws-pipeline.png' | relative_url }}" alt="AWS architecture diagram for the weather pipeline: Lambda, Kinesis Firehose, S3, Glue, Athena, and Grafana" width="112" height="84" loading="lazy">
+    <div>
+      <h3><a href="{{ '/awsdatapipeline' | relative_url }}">AWS Data Engineering Pipeline - Real-Time Weather Analytics</a></h3>
+      <p>Serverless analytics on AWS. EventBridge triggers Lambda, Kinesis Firehose lands records in S3, Glue catalogs and transforms them, Athena queries the result, and Step Functions runs the jobs. Grafana is the dashboard. CloudWatch holds the logs.</p>
+    </div>
+  </li>
+  <li class="archive-row">
+    <img src="{{ '/images/guaconomics.png' | relative_url }}" alt="Guaconomics screen for predicting avocado prices" width="112" height="84" loading="lazy">
+    <div>
+      <h3><a href="{{ '/guaconomics' | relative_url }}">Guaconomics - Avocado Price Predictor</a></h3>
+      <p>Full-stack machine learning app. A Random Forest model trained on Hass Avocado Board data serves price predictions through a Flask API and a Next.js interface.</p>
+    </div>
+  </li>
+  <li class="archive-row">
+    <img src="{{ '/images/logo.png' | relative_url }}" alt="Damage Detective logo" width="112" height="84" loading="lazy">
+    <div>
+      <h3><a href="{{ '/damagedetective' | relative_url }}">Damage Detective - Generative AI House Inspection</a></h3>
+      <p>Hacklytics 2024 project. A visual question-answering model describes the damage, then Llama-2 turns that context into a repair estimate. Two models, one handoff.</p>
+    </div>
+  </li>
+  <li class="archive-row">
+    <img src="{{ '/images/customer-segments.png' | relative_url }}" alt="3D scatter plot of customer clusters by monetary value, frequency, and recency" width="112" height="84" loading="lazy">
+    <div>
+      <h3><a href="{{ '/customersegmentation' | relative_url }}">Customer Segmentation - Online Retail K-Means</a></h3>
+      <p>Unsupervised segmentation of online retail customers with monetary value, recency, and frequency features.</p>
+    </div>
+  </li>
+  <li class="archive-row">
+    <img src="{{ '/images/jireh.jpg' | relative_url }}" alt="Jireh app icon" width="112" height="84" loading="lazy">
+    <div>
+      <h3><a href="{{ '/jireh' | relative_url }}">Jireh - Family Budget Tracker</a></h3>
+      <p>Expo and React Native app for logging family income and expenses, with running totals for income, spending, and balance.</p>
+    </div>
+  </li>
+  </ul>
+  <div class="earlier-apps prose">
+{% capture earlier_apps %}
 
 ### Earlier web apps
 
 - [Minimalist E-commerce](https://github.com/alexkimrow/Minimalist-E-commerce) — React storefront. [Live demo](https://minimalist-e-commerce-ashen.vercel.app/)
 - [Car Rental](https://github.com/alexkimrow/car-rental) — React and SCSS rental site. [Live demo](https://car-rental-sage.vercel.app/)
 - [Netflix clone](https://github.com/alexkimrow/Netflix-clone) — React, Redux, Firestore, Google auth, and Stripe checkout
+
+{% endcapture %}{{ earlier_apps | markdownify }}
+  </div>
+</section>
+
+<section class="section" id="experience" aria-labelledby="experience-title">
+  <div class="section-heading">
+    <h2 id="experience-title">Experience &amp; Education</h2>
+  </div>
+  <div class="experience-grid">
+    <div class="experience-roles prose">
+{% capture roles %}
+
+### Experience
+
+Roles and dates follow my [LinkedIn](https://www.linkedin.com/in/alexkimro/).
+
+**Engineer**<br>
+[Reltio](https://www.reltio.com/) · Cloud Data & AI Platform | Jan 2025 – Present
+
+- Engineer on the Cloud Data & AI Platform. The product is cloud infrastructure for real-time master data and business context that enterprise AI agents use.
+
+**Graduate Teaching Assistant**<br>
+[Georgia Institute of Technology](https://www.gatech.edu/) · Machine Learning, CS 7641 | Jan 2025 – Apr 2026 · Remote
+
+- Teaching assistant for the graduate Machine Learning course, CS 7641.
+
+**Machine Learning Engineer**<br>
+[Intext AI](https://www.linkedin.com/company/intext-ai) | Jun 2025 – Aug 2025
+
+- Machine learning engineering role at an early-stage AI company.
+
+**Data Engineer**<br>
+[Divergent](https://www.linkedin.com/company/divergenttechnologies) · Machine Learning Additive Manufacturing, Software | Jul 2024 – Nov 2024 · Los Angeles, California
+
+- Data engineer on the machine learning additive-manufacturing software team at Divergent, a digital manufacturing company.
+
+**Engineer**<br>
+[FutureSoft, Inc.](https://www.linkedin.com/company/futuresoft-inc.) | Apr 2022 – Jun 2024 · Houston, Texas
+
+- Software engineer at FutureSoft in Houston. The company builds terminal-emulation software.
+
+**Junior Software Engineer**<br>
+Things Above Apparel | Jan 2021 – Jan 2022
+
+- Junior software engineer at Things Above Apparel.
+
+{% endcapture %}{{ roles | markdownify }}
+    </div>
+    <div class="experience-sidebar prose">
+{% capture education_and_skills %}
+
+### Education
+
+**Master of Science in Computer Science**<br>
+Georgia Institute of Technology | Specialization: AI / Machine Learning
+
+### Technical Skills
+
+**AI agents and MCP**<br>
+Model Context Protocol (MCP) | Tool-using agents | LLMs | Context and tool design
+
+**AWS**<br>
+Lambda | EventBridge | SQS | Kinesis Firehose | S3 | Glue | Athena | Step Functions | CloudWatch
+
+**Machine learning**<br>
+Python | PyTorch | scikit-learn | Pandas | NumPy | Matplotlib | Seaborn | OpenCV
+
+**Languages**<br>
+Python | SQL | Java | JavaScript | C++
+
+**Other cloud and data**<br>
+Apache Spark | Azure | Microsoft Fabric | Power BI | Docker | FastAPI | REST | GraphQL | Node.js | MongoDB | MySQL
+
+**Also**<br>
+Master data management | MLOps | NLP | Computer vision
+
+{% endcapture %}{{ education_and_skills | markdownify }}
+    </div>
+  </div>
+</section>

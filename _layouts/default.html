@@ -1,202 +1,51 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<!doctype html>
+<html lang="en">
 <head>
-   {% if site.google_analytics %}
-   <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
-   <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      
-      gtag('config', '{{ site.google_analytics }}');
-   </script>
-   {% endif %}
-   <meta charset="UTF-8">
-   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-   <meta name="viewport" content="width=device-width, initial-scale=1">
-   {% seo %}
-   <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
-   <!--[if lt IE 9]>
-   <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
-   <![endif]-->
-   <style>
-      @media screen and (min-width: 1200px) {
-         .wrapper {
-            width: 1100px;
-            max-width: 90%;
-         }
-         section {
-            width: 740px;
-         }
-      }
-      nav {
-         background: #f4f4f4;
-         padding: 10px 0;
-         margin-bottom: 20px;
-         border-radius: 5px;
-      }
-      nav ul {
-         list-style: none;
-         padding: 0;
-         margin: 0;
-         display: flex;
-         flex-wrap: wrap;
-         gap: 15px;
-      }
-      nav ul li {
-         display: inline;
-      }
-      nav ul li a {
-         color: #267CB9;
-         text-decoration: none;
-         font-weight: 500;
-         padding: 5px 10px;
-         border-radius: 3px;
-         transition: background 0.2s;
-      }
-      nav ul li a:hover {
-         background: #e0e0e0;
-      }
-      .focus-grid {
-         display: grid;
-         grid-template-columns: 1fr 1fr;
-         gap: 12px;
-         margin: 16px 0 8px;
-      }
-      .focus-card {
-         background: #f4f7fb;
-         border-left: 4px solid #267CB9;
-         border-radius: 4px;
-         padding: 12px 14px;
-      }
-      .focus-card h3 {
-         margin: 0 0 6px;
-         font-size: 1.05rem;
-      }
-      .focus-card p {
-         margin: 0;
-      }
-      .profile-photo {
-         width: 168px;
-         height: 168px;
-         max-width: 100%;
-         object-fit: cover;
-         border-radius: 50%;
-         display: block;
-      }
-      img.project-shot {
-         display: block;
-         width: 100%;
-         height: auto;
-         margin: 8px 0 20px;
-         border: 1px solid #e6e6e6;
-         border-radius: 8px;
-         background: #fff;
-      }
-      header p,
-      section {
-         overflow-wrap: break-word;
-      }
-      pre {
-         max-width: 100%;
-         overflow-x: auto;
-         -webkit-overflow-scrolling: touch;
-      }
-      @media screen and (max-width: 960px) {
-         body {
-            padding: 16px;
-         }
-         div.wrapper {
-            width: auto;
-            margin: 0;
-         }
-         header,
-         section,
-         footer {
-            float: none;
-            position: static;
-            width: auto;
-         }
-         header {
-            padding: 0 0 4px;
-         }
-         header ul,
-         header p.view {
-            position: static;
-         }
-         section {
-            border: 0;
-            padding: 8px 0 32px;
-            margin: 0;
-         }
-         footer {
-            bottom: auto;
-         }
-         .profile-photo {
-            width: 112px;
-            height: 112px;
-         }
-         .focus-grid {
-            grid-template-columns: 1fr;
-         }
-         nav ul {
-            gap: 8px;
-         }
-         nav ul li a {
-            display: inline-block;
-            padding: 8px 12px;
-            background: #fff;
-            border: 1px solid #e5e5e5;
-         }
-         h1 {
-            font-size: 26px;
-         }
-      }
-      @media screen and (max-width: 700px) {
-         .focus-grid {
-            grid-template-columns: 1fr;
-         }
-      }
-   </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page.summary | default: site.description | escape }}">
+  <title>{% if page.title != site.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
 <body>
-   <div class="wrapper">
-      <header>
-         <h1><a href="{{ "/" | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
-         {% if site.logo %}
-         <img class="profile-photo" src="{{site.logo | relative_url}}" alt="Alex Ro" />
-         {% endif %}
-         <p>{{ site.description | default: site.github.project_tagline }}</p>
-         {% if site.github.is_project_page %}
-         <p class="view"><a href="{{ site.github.repository_url }}">View the Project on GitHub <small>{{ site.github.repository_nwo }}</small></a></p>
-         {% endif %}
-         {% if site.show_downloads %}
-         <ul class="downloads">
-            <li><a href="{{ site.github.zip_url }}">Download <strong>ZIP File</strong></a></li>
-            <li><a href="{{ site.github.tar_url }}">Download <strong>TAR Ball</strong></a></li>
-            <li><a href="{{ site.github.repository_url }}">View On <strong>GitHub</strong></a></li>
-         </ul>
-         {% endif %}
-      </header>
-      <section>
-         <nav>
-            <ul>
-               <li><a href="{{ "/" | relative_url }}#about-me">About</a></li>
-               <li><a href="{{ "/" | relative_url }}#technical-skills">Skills</a></li>
-               <li><a href="{{ "/" | relative_url }}#education">Education</a></li>
-               <li><a href="{{ "/" | relative_url }}#experience">Experience</a></li>
-               <li><a href="{{ "/" | relative_url }}#projects">Projects</a></li>
-            </ul>
-         </nav>
-         {{ content }}
-      </section>
-      <footer>
-         {% if site.github.is_project_page %}
-         <p>This project is maintained by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a></p>
-         {% endif %}
-         <p><small>Hosted on GitHub Pages &mdash; Theme by <a href="https://github.com/orderedlist">orderedlist</a></small></p>
-      </footer>
-   </div>
-   <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="shell nav" aria-label="Main navigation">
+      <a class="wordmark" href="{{ '/' | relative_url }}">Alex Ro</a>
+      <ul class="link-list">
+        <li><a href="{{ '/' | relative_url }}#work">Work</a></li>
+        <li><a href="{{ '/' | relative_url }}#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" class="shell" tabindex="-1">
+    {% if page.home %}
+      {{ content }}
+    {% else %}
+      <article class="detail">
+        <a class="back" href="{{ '/' | relative_url }}#{% if page.project_index %}work{% else %}earlier-work{% endif %}">← Back to work</a>
+        <header class="detail-header">
+          {% if page.project_index %}<p class="meta">Selected work / {{ page.project_index }} / 2026</p>{% endif %}
+          <h1>{{ page.title | escape }}</h1>
+          {% if page.summary %}<p class="detail-summary">{{ page.summary | escape }}</p>{% endif %}
+          {% if page.stack %}<p class="meta stack">{{ page.stack | join: ' · ' | escape }}</p>{% endif %}
+          {% include project-links.html project=page %}
+        </header>
+        <div class="prose">
+          {{ content }}
+        </div>
+      </article>
+    {% endif %}
+  </main>
+  <footer class="site-footer" id="contact">
+    <div class="shell footer-inner">
+      <h2>Contact</h2>
+      {% include social.html %}
+    </div>
+  </footer>
 </body>
 </html>
