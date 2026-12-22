@@ -62,13 +62,6 @@ home: true
     </div>
   </li>
   <li class="archive-row">
-    <img src="{{ '/images/guaconomics.png' | relative_url }}" alt="Guaconomics screen for predicting avocado prices" width="112" height="84" loading="lazy">
-    <div>
-      <h3><a href="{{ '/guaconomics' | relative_url }}">Guaconomics - Avocado Price Predictor</a></h3>
-      <p>Full-stack machine learning app. A Random Forest model trained on Hass Avocado Board data serves price predictions through a Flask API and a Next.js interface.</p>
-    </div>
-  </li>
-  <li class="archive-row">
     <img src="{{ '/images/logo.png' | relative_url }}" alt="Damage Detective logo" width="112" height="84" loading="lazy">
     <div>
       <h3><a href="{{ '/damagedetective' | relative_url }}">Damage Detective - Generative AI House Inspection</a></h3>
@@ -82,25 +75,7 @@ home: true
       <p>Unsupervised segmentation of online retail customers with monetary value, recency, and frequency features.</p>
     </div>
   </li>
-  <li class="archive-row">
-    <img src="{{ '/images/jireh.jpg' | relative_url }}" alt="Jireh app icon" width="112" height="84" loading="lazy">
-    <div>
-      <h3><a href="{{ '/jireh' | relative_url }}">Jireh - Family Budget Tracker</a></h3>
-      <p>Expo and React Native app for logging family income and expenses, with running totals for income, spending, and balance.</p>
-    </div>
-  </li>
   </ul>
-  <div class="earlier-apps prose">
-{% capture earlier_apps %}
-
-### Earlier web apps
-
-- [Minimalist E-commerce](https://github.com/alexkimrow/Minimalist-E-commerce) — React storefront. [Live demo](https://minimalist-e-commerce-ashen.vercel.app/)
-- [Car Rental](https://github.com/alexkimrow/car-rental) — React and SCSS rental site. [Live demo](https://car-rental-sage.vercel.app/)
-- [Netflix clone](https://github.com/alexkimrow/Netflix-clone) — React, Redux, Firestore, Google auth, and Stripe checkout
-
-{% endcapture %}{{ earlier_apps | markdownify }}
-  </div>
 </section>
 
 <section class="section" id="experience" aria-labelledby="experience-title">
