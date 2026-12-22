@@ -4,7 +4,7 @@ home: true
 ---
 <section class="hero" id="about-me" aria-labelledby="intro">
   <div class="hero-copy">
-    <p class="meta hero-label">Alex Ro / Software engineer</p>
+    <p class="meta hero-label">Alex Ro / AI Agentic Engineer / Machine Learning Engineer</p>
     <h1 id="intro">AI agents, MCP,<br> and <em>AWS.</em></h1>
     <p class="hero-summary">I’m an M.S. Computer Science student at Georgia Tech and an engineer on Reltio’s Cloud Data &amp; AI Platform. I focus on AI agents that use the Model Context Protocol and the AWS systems they depend on.</p>
     {% include social.html %}
@@ -16,7 +16,7 @@ home: true
 
 <section class="section" id="work" aria-labelledby="work-title">
   <div class="section-heading" id="projects">
-    <h2 id="work-title">Selected Work</h2>
+    <h2 id="work-title">Personal Projects</h2>
     <p class="meta">2026</p>
   </div>
   <div class="gallery">
@@ -40,9 +40,20 @@ home: true
 
 <section class="section archive" id="earlier-work" aria-labelledby="archive-title">
   <div class="section-heading">
-    <h2 id="archive-title">Earlier Work</h2>
+    <h2 id="archive-title">Production Systems &amp; Projects</h2>
   </div>
   <ul class="archive-list">
+  <li class="archive-row">
+    <div class="archive-tile" aria-hidden="true">
+      <span>Reltio</span>
+      <span class="meta">MCP</span>
+    </div>
+    <div>
+      <h3>Reltio MCP — Customer-Facing Ticket Deflection</h3>
+      <p class="meta archive-meta">Reltio · AI Engineer, Agents</p>
+      <p>Built RIA, a customer-facing AI assistant that deflected 40% of support tickets and improved bug-ticket quality by 25%. The work was part of a company-wide AI initiative across 3+ projects using MCP automation and agentic RAG.</p>
+    </div>
+  </li>
   <li class="archive-row">
     <img src="{{ '/images/aws-pipeline.png' | relative_url }}" alt="AWS architecture diagram for the weather pipeline: Lambda, Kinesis Firehose, S3, Glue, Athena, and Grafana" width="112" height="84" loading="lazy">
     <div>
@@ -94,13 +105,10 @@ home: true
 
 <section class="section" id="experience" aria-labelledby="experience-title">
   <div class="section-heading">
-    <h2 id="experience-title">Experience &amp; Education</h2>
+    <h2 id="experience-title">Experience</h2>
   </div>
-  <div class="experience-grid">
-    <div class="experience-roles prose">
+  <div class="prose">
 {% capture roles %}
-
-### Experience
 
 Roles and dates follow my [LinkedIn](https://www.linkedin.com/in/alexkimro/).
 
@@ -135,16 +143,29 @@ Things Above Apparel | Jan 2021 – Jan 2022
 - Junior software engineer at Things Above Apparel.
 
 {% endcapture %}{{ roles | markdownify }}
-    </div>
-    <div class="experience-sidebar prose">
-{% capture education_and_skills %}
+  </div>
+</section>
 
-### Education
+<section class="section" id="education" aria-labelledby="education-title">
+  <div class="section-heading">
+    <h2 id="education-title">Education</h2>
+  </div>
+  <div class="prose">
+{% capture education %}
 
 **Master of Science in Computer Science**<br>
 Georgia Institute of Technology | Specialization: AI / Machine Learning
 
-### Technical Skills
+{% endcapture %}{{ education | markdownify }}
+  </div>
+</section>
+
+<section class="section" id="skills" aria-labelledby="skills-title">
+  <div class="section-heading">
+    <h2 id="skills-title">Technical Skills</h2>
+  </div>
+  <div class="prose">
+{% capture skills %}
 
 **AI agents and MCP**<br>
 Model Context Protocol (MCP) | Tool-using agents | LLMs | Context and tool design
@@ -164,7 +185,6 @@ Apache Spark | Azure | Microsoft Fabric | Power BI | Docker | FastAPI | REST | G
 **Also**<br>
 Master data management | MLOps | NLP | Computer vision
 
-{% endcapture %}{{ education_and_skills | markdownify }}
-    </div>
+{% endcapture %}{{ skills | markdownify }}
   </div>
 </section>

@@ -16,7 +16,7 @@
     <nav class="shell nav" aria-label="Main navigation">
       <a class="wordmark" href="{{ '/' | relative_url }}">Alex Ro</a>
       <ul class="link-list">
-        <li><a href="{{ '/' | relative_url }}#work">Work</a></li>
+        <li><a href="{{ '/' | relative_url }}#work">Projects</a></li>
         <li><a href="{{ '/' | relative_url }}#experience">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -29,7 +29,7 @@
       <article class="detail">
         <a class="back" href="{{ '/' | relative_url }}#{% if page.project_index %}work{% else %}earlier-work{% endif %}">← Back to work</a>
         <header class="detail-header">
-          {% if page.project_index %}<p class="meta">Selected work / {{ page.project_index }} / 2026</p>{% endif %}
+          {% if page.project_index %}<p class="meta">Personal projects / {{ page.project_index }} / 2026</p>{% endif %}
           <h1{% if page.title_id %} id="{{ page.title_id | escape }}"{% endif %}>{{ page.title | escape }}</h1>
           {% if page.summary %}<p class="detail-summary">{{ page.summary | escape }}</p>{% endif %}
           {% if page.stack %}<p class="meta stack">{{ page.stack | join: ' · ' | escape }}</p>{% endif %}
