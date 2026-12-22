@@ -152,11 +152,20 @@ a:hover { text-decoration-thickness: .12em; }
   border-bottom: 1px solid var(--line);
 }
 .archive-row img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: var(--white); border: 1px solid var(--line); }
+.archive-tile {
+  display: grid;
+  place-content: center;
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--accent);
+  font: 400 clamp(1.25rem, 4vw, 2rem)/1 var(--serif);
+  text-align: center;
+}
 .archive-row h3 { font-size: clamp(1.55rem, 3vw, 2.25rem); }
 .archive-row p { margin-top: .35rem; color: var(--muted); font-size: .9rem; }
+.archive-row .archive-meta { font-size: .75rem; }
 .earlier-apps { margin-top: 2rem; }
-.experience-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 5.5rem); }
-.experience-sidebar { padding-left: clamp(1rem, 3vw, 2rem); border-left: 1px solid var(--line); }
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { min-height: 9rem; padding-block: 1.5rem; }
 
@@ -198,11 +207,10 @@ a:hover { text-decoration-thickness: .12em; }
 @media (max-width: 520px) {
   .nav .link-list { gap: .25rem .8rem; font-size: .8125rem; }
   .wordmark { font-size: 1.7rem; }
-  .hero, .gallery, .experience-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero, .gallery { grid-template-columns: minmax(0, 1fr); }
   .hero { padding-block: 2.8rem 2.4rem; }
   .portrait { width: min(100%, 23rem); }
   .portrait img { aspect-ratio: 5 / 4; }
   .archive-row { grid-template-columns: 4.25rem minmax(0, 1fr); align-items: start; }
-  .experience-sidebar { padding: 1.5rem 0 0; border-left: 0; border-top: 1px solid var(--line); }
   .footer-inner { flex-wrap: wrap; min-height: 7.5rem; }
 }
